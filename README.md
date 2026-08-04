@@ -1,5 +1,5 @@
 # LexAI – AI-Powered Indian Legal Assistance System
-### Final Year Project | B.Tech Computer Science | Gaurav Govind Nikam
+### MCA Final Year Project | Gaurav Govind Nikam
 
 ---
 
