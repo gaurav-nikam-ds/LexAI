@@ -143,6 +143,18 @@ python app.py
 
 ---
 
+## 🙋 My Contribution
+
+Individual project. What I did:
+
+- Built the full pipeline: data collection, text preprocessing, model training, and integration (`01_data_collection` to `03_model_training`)
+- Developed the Flask web app with user roles, SQLite storage and a Gemini API fallback for complex queries
+- Containerised the app (Dockerfile, Procfile) for deployment, and presented it at the external viva
+
+## 🧰 Skills Demonstrated
+
+Python | Flask | NLP (NLTK) | Scikit-learn | SQLite | Gemini API | Docker | Full-stack ML application
+
 ## 🔮 Future Work
 
 - Fine-tune BERT/LegalBERT on larger Indian legal corpus
