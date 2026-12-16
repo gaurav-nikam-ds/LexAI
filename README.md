@@ -3,6 +3,15 @@
 
 ---
 
+## ⚡ At a Glance
+
+| | |
+|:--|:--|
+| **🙋 My role** | Built the full pipeline: data collection, preprocessing, model training, Flask app, Gemini fallback and deployment |
+| **📈 Result** | Free legal guidance on IPC, BNS, CrPC and BNSS in English and Hinglish · classifiers at **~82% (category) and ~75% (risk) accuracy** |
+| **🛠️ Stack** | Python · Flask · NLTK · Scikit-learn · SQLite · Gemini API · Docker |
+| **🔗 Live / Source** | [Live app](https://lexai-india.onrender.com/) · MCA final-year project |
+
 ## 📌 Problem Statement
 
 Legal help in India is expensive and inaccessible for most common people.
