@@ -1,6 +1,8 @@
 # LexAI – AI-Powered Indian Legal Assistance System
 ### MCA Final Year Project | Gaurav Govind Nikam
 
+**Reviewer summary:** MCA capstone demonstrating text preprocessing, TF-IDF/Random Forest classification, Flask integration and a generative-AI fallback. Documented category and risk classifier results are approximately 82% and 75%. Educational legal-information prototype, not legal advice; heuristic risk mappings are not validated predictions of legal outcomes.
+
 ---
 
 ## ⚡ At a Glance
@@ -8,7 +10,7 @@
 | | |
 |:--|:--|
 | **🙋 My role** | Built the full pipeline: data collection, preprocessing, model training, Flask app, Gemini fallback and deployment |
-| **📈 Result** | Free legal guidance on IPC, BNS, CrPC and BNSS in English and Hinglish · classifiers at **~82% (category) and ~75% (risk) accuracy** |
+| **📈 Result** | Legal-information prototype in English and Hinglish · classifiers at **~82% (category) and ~75% (risk) accuracy** |
 | **🛠️ Stack** | Python · Flask · NLTK · Scikit-learn · SQLite · Gemini API · Docker |
 | **🔗 Live / Source** | [Live app](https://lexai-india.onrender.com/) · MCA final-year project |
 
@@ -21,7 +23,7 @@ Most people don't know:
 - What to do after a cheque bounce
 - Which IPC section applies to their case
 
-**LexAI** is an AI + ML based system that provides free, instant legal guidance
+**LexAI** is an AI + ML based system that generates informational responses
 based on Indian law (IPC, BNS 2023, CrPC, BNSS 2023) in English and Hinglish.
 
 ---
@@ -64,7 +66,7 @@ This project was built step by step, following a proper ML workflow:
 - Flask web app integrates ML models for real-time prediction
 - Gemini AI as fallback for complex/unseen queries
 - Rule-based intent matching for known questions (50+ patterns)
-- Win probability derived from risk level (data-driven mapping)
+- Illustrative score derived from risk level (heuristic mapping, not a validated probability of success)
 
 ### Step 5 – Web Application
 - **4 user roles**: Admin, Lawyer, Client, Chatbot Manager
@@ -83,13 +85,7 @@ This project was built step by step, following a proper ML workflow:
 | **Admin** | ❌ Admin only | User Management, System Stats |
 | **Chatbot Manager** | ❌ Admin only | Intent Management, Logs, Analytics |
 
-**Demo accounts:**
-```
-client1 / client123
-lawyer1 / lawyer123
-admin1  / admin123
-cbm1    / cbm123
-```
+**Demo access:** Provision a test account through local application setup or the approved registration flow. Do not publish administrator or test-account passwords. Use fictional inputs during demonstrations and rotate any previously shared credentials.
 
 ---
 
@@ -182,3 +178,6 @@ Always consult a qualified lawyer for your specific legal situation.
 ---
 
 *Made with ❤️ by Gaurav Govind Nikam · MCA Final Year Project · 2026*
+
+
+[Author profile](https://github.com/gaurav-nikam-ds)
